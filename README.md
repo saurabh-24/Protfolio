@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A lightweight, zero-dependency static portfolio website built with semantic HTML, modern CSS (with light/dark theme toggle), and vanilla JavaScript. Ready to deploy on Netlify, Vercel, GitHub Pages, or Cloudflare Pages with no build step required.
+A lightweight, zero-dependency static portfolio website built with semantic HTML, modern CSS (with light/dark theme toggle), and vanilla JavaScript.
 
 ## Project Structure
 
